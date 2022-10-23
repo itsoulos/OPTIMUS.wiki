@@ -1,2 +1,2 @@
 Welcome to the OPTIMUS wiki!
-[manual](https://github.com/itsoulos/OPTIMUS/blob/master/MANUAL/docs/html/index.html)
+[manual](http://htmlpreview.github.io/?https://github.com/itsoulos/OPTIMUS/blob/master/MANUAL/docs/html/index.html)
